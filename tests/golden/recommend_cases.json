@@ -1,0 +1,6025 @@
+{
+ "catalogVersion": "test-1",
+ "cases": [
+  {
+   "name": "A3 조합",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 3.0
+    },
+    {
+     "noteKey": "rose",
+     "layer": "middle",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "sandalwood",
+     "layer": "base",
+     "intensity": 0.5
+    }
+   ],
+   "disliked": [],
+   "preferred": [],
+   "k": 10,
+   "displayRatios": [
+    {
+     "accord": "citrus",
+     "percent": 57
+    },
+    {
+     "accord": "floral",
+     "percent": 13
+    },
+    {
+     "accord": "woody",
+     "percent": 11
+    },
+    {
+     "accord": "fresh",
+     "percent": 9
+    },
+    {
+     "accord": "green",
+     "percent": 3
+    },
+    {
+     "accord": "spicy",
+     "percent": 2
+    },
+    {
+     "accord": "fruity",
+     "percent": 1
+    },
+    {
+     "accord": "powdery",
+     "percent": 1
+    },
+    {
+     "accord": "sweet",
+     "percent": 1
+    },
+    {
+     "accord": "earthy",
+     "percent": 1
+    },
+    {
+     "accord": "chypre",
+     "percent": 1
+    }
+   ],
+   "balanceHints": [],
+   "recommendations": [
+    {
+     "perfumeKey": "T004",
+     "score": 0.8734380682525106,
+     "similarity": 0.8734380682525106,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8441976662941508,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "cedarwood",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T009",
+     "score": 0.8730196154406499,
+     "similarity": 0.8730196154406499,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8435129253292877,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "patchouli",
+      "pink pepper"
+     ]
+    },
+    {
+     "perfumeKey": "T005",
+     "score": 0.8730196154406499,
+     "similarity": 0.8730196154406499,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8435129253292877,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "vetiver",
+      "grapefruit"
+     ]
+    },
+    {
+     "perfumeKey": "T014",
+     "score": 0.8730196154406499,
+     "similarity": 0.8730196154406499,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8435129253292877,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "musk",
+      "lychee"
+     ]
+    },
+    {
+     "perfumeKey": "T010",
+     "score": 0.8730196154406499,
+     "similarity": 0.8730196154406499,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8435129253292877,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "patchouli",
+      "geranium"
+     ]
+    },
+    {
+     "perfumeKey": "T012",
+     "score": 0.8440975768229821,
+     "similarity": 0.8440975768229821,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.7961859530458314,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "oakmoss"
+     ]
+    },
+    {
+     "perfumeKey": "T011",
+     "score": 0.8437835982256183,
+     "similarity": 0.8437835982256183,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.7956721698865088,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "musk",
+      "patchouli"
+     ]
+    },
+    {
+     "perfumeKey": "T015",
+     "score": 0.7094293641680095,
+     "similarity": 0.7094293641680095,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.5758197868831492,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "green tea"
+     ]
+    },
+    {
+     "perfumeKey": "T044",
+     "score": 0.7077349113723833,
+     "similarity": 0.7077349113723833,
+     "accordSim": 0.7188213270303523,
+     "noteMatch": 0.7006799195900393,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 26.316,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 26.316,
+       "blendPct": 10.8094
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 21.053,
+       "blendPct": 8.518011111111111
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "cedarwood"
+     ]
+    },
+    {
+     "perfumeKey": "T001",
+     "score": 0.7075948789873713,
+     "similarity": 0.7075948789873713,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.5728179020421048,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "osmanthus"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "맹점 조합",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 3.0
+    },
+    {
+     "noteKey": "osmanthus",
+     "layer": "middle",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "sandalwood",
+     "layer": "base",
+     "intensity": 0.5
+    }
+   ],
+   "disliked": [],
+   "preferred": [],
+   "k": 10,
+   "displayRatios": [
+    {
+     "accord": "citrus",
+     "percent": 54
+    },
+    {
+     "accord": "floral",
+     "percent": 13
+    },
+    {
+     "accord": "woody",
+     "percent": 11
+    },
+    {
+     "accord": "fresh",
+     "percent": 9
+    },
+    {
+     "accord": "green",
+     "percent": 3
+    },
+    {
+     "accord": "fruity",
+     "percent": 2
+    },
+    {
+     "accord": "powdery",
+     "percent": 2
+    },
+    {
+     "accord": "sweet",
+     "percent": 2
+    },
+    {
+     "accord": "spicy",
+     "percent": 2
+    },
+    {
+     "accord": "earthy",
+     "percent": 1
+    },
+    {
+     "accord": "chypre",
+     "percent": 1
+    }
+   ],
+   "balanceHints": [],
+   "recommendations": [
+    {
+     "perfumeKey": "T001",
+     "score": 0.8768367140270797,
+     "similarity": 0.8768367140270797,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.8513494354762685,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "white musk"
+     ]
+    },
+    {
+     "perfumeKey": "T026",
+     "score": 0.7290758451627978,
+     "similarity": 0.7290758451627978,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.6095589227892616,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "musk",
+      "mandarin orange"
+     ]
+    },
+    {
+     "perfumeKey": "T004",
+     "score": 0.6390324862103615,
+     "similarity": 0.6390324862103615,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4622152445034567,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "cedarwood",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T009",
+     "score": 0.6388199359395694,
+     "similarity": 0.6388199359395694,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4618674349694333,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "patchouli",
+      "pink pepper"
+     ]
+    },
+    {
+     "perfumeKey": "T005",
+     "score": 0.6388199359395694,
+     "similarity": 0.6388199359395694,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4618674349694333,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "vetiver",
+      "grapefruit"
+     ]
+    },
+    {
+     "perfumeKey": "T014",
+     "score": 0.6388199359395694,
+     "similarity": 0.6388199359395694,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4618674349694333,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "musk",
+      "lychee"
+     ]
+    },
+    {
+     "perfumeKey": "T010",
+     "score": 0.6388199359395694,
+     "similarity": 0.6388199359395694,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4618674349694333,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "patchouli",
+      "geranium"
+     ]
+    },
+    {
+     "perfumeKey": "T012",
+     "score": 0.6241372230162006,
+     "similarity": 0.6241372230162006,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4378411774584662,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "rose",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T011",
+     "score": 0.6239795436737071,
+     "similarity": 0.6239795436737071,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4375831567162041,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "rose",
+      "musk"
+     ]
+    },
+    {
+     "perfumeKey": "T017",
+     "score": 0.5646405992139937,
+     "similarity": 0.5646405992139937,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.3404830657821275,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "cedarwood",
+      "grapefruit",
+      "lavender"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "불호 패출리",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 3.0
+    },
+    {
+     "noteKey": "rose",
+     "layer": "middle",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "sandalwood",
+     "layer": "base",
+     "intensity": 0.5
+    }
+   ],
+   "disliked": [
+    "patchouli"
+   ],
+   "preferred": [],
+   "k": 10,
+   "displayRatios": [
+    {
+     "accord": "citrus",
+     "percent": 57
+    },
+    {
+     "accord": "floral",
+     "percent": 13
+    },
+    {
+     "accord": "woody",
+     "percent": 11
+    },
+    {
+     "accord": "fresh",
+     "percent": 9
+    },
+    {
+     "accord": "green",
+     "percent": 3
+    },
+    {
+     "accord": "spicy",
+     "percent": 2
+    },
+    {
+     "accord": "fruity",
+     "percent": 1
+    },
+    {
+     "accord": "powdery",
+     "percent": 1
+    },
+    {
+     "accord": "sweet",
+     "percent": 1
+    },
+    {
+     "accord": "earthy",
+     "percent": 1
+    },
+    {
+     "accord": "chypre",
+     "percent": 1
+    }
+   ],
+   "balanceHints": [],
+   "recommendations": [
+    {
+     "perfumeKey": "T004",
+     "score": 0.8734380682525106,
+     "similarity": 0.8734380682525106,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8441976662941508,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "cedarwood",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T005",
+     "score": 0.8730196154406499,
+     "similarity": 0.8730196154406499,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8435129253292877,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "vetiver",
+      "grapefruit"
+     ]
+    },
+    {
+     "perfumeKey": "T014",
+     "score": 0.8730196154406499,
+     "similarity": 0.8730196154406499,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8435129253292877,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "musk",
+      "lychee"
+     ]
+    },
+    {
+     "perfumeKey": "T012",
+     "score": 0.8440975768229821,
+     "similarity": 0.8440975768229821,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.7961859530458314,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "oakmoss"
+     ]
+    },
+    {
+     "perfumeKey": "T015",
+     "score": 0.7094293641680095,
+     "similarity": 0.7094293641680095,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.5758197868831492,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "green tea"
+     ]
+    },
+    {
+     "perfumeKey": "T044",
+     "score": 0.7077349113723833,
+     "similarity": 0.7077349113723833,
+     "accordSim": 0.7188213270303523,
+     "noteMatch": 0.7006799195900393,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 26.316,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 26.316,
+       "blendPct": 10.8094
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 21.053,
+       "blendPct": 8.518011111111111
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "cedarwood"
+     ]
+    },
+    {
+     "perfumeKey": "T001",
+     "score": 0.7075948789873713,
+     "similarity": 0.7075948789873713,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.5728179020421048,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "osmanthus"
+     ]
+    },
+    {
+     "perfumeKey": "T013",
+     "score": 0.6911314274789631,
+     "similarity": 0.6911314274789631,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.5458777086647094,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "musk",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T018",
+     "score": 0.6502480611279303,
+     "similarity": 0.6502480611279303,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.47897765463574676,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "cardamom",
+      "vanilla",
+      "amber"
+     ]
+    },
+    {
+     "perfumeKey": "T017",
+     "score": 0.643306885266076,
+     "similarity": 0.643306885266076,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.4676193668618034,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "cedarwood",
+      "grapefruit",
+      "lavender"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "선호 플로럴",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 3.0
+    },
+    {
+     "noteKey": "rose",
+     "layer": "middle",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "sandalwood",
+     "layer": "base",
+     "intensity": 0.5
+    }
+   ],
+   "disliked": [],
+   "preferred": [
+    "floral"
+   ],
+   "k": 10,
+   "displayRatios": [
+    {
+     "accord": "citrus",
+     "percent": 57
+    },
+    {
+     "accord": "floral",
+     "percent": 13
+    },
+    {
+     "accord": "woody",
+     "percent": 11
+    },
+    {
+     "accord": "fresh",
+     "percent": 9
+    },
+    {
+     "accord": "green",
+     "percent": 3
+    },
+    {
+     "accord": "spicy",
+     "percent": 2
+    },
+    {
+     "accord": "fruity",
+     "percent": 1
+    },
+    {
+     "accord": "powdery",
+     "percent": 1
+    },
+    {
+     "accord": "sweet",
+     "percent": 1
+    },
+    {
+     "accord": "earthy",
+     "percent": 1
+    },
+    {
+     "accord": "chypre",
+     "percent": 1
+    }
+   ],
+   "balanceHints": [],
+   "recommendations": [
+    {
+     "perfumeKey": "T004",
+     "score": 0.8165292614272596,
+     "similarity": 0.8734380682525106,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8441976662941508,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "cedarwood",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T009",
+     "score": 0.8161526538965849,
+     "similarity": 0.8730196154406499,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8435129253292877,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "patchouli",
+      "pink pepper"
+     ]
+    },
+    {
+     "perfumeKey": "T005",
+     "score": 0.8161526538965849,
+     "similarity": 0.8730196154406499,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8435129253292877,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "vetiver",
+      "grapefruit"
+     ]
+    },
+    {
+     "perfumeKey": "T014",
+     "score": 0.8161526538965849,
+     "similarity": 0.8730196154406499,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8435129253292877,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "musk",
+      "lychee"
+     ]
+    },
+    {
+     "perfumeKey": "T010",
+     "score": 0.8161526538965849,
+     "similarity": 0.8730196154406499,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.8435129253292877,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "patchouli",
+      "geranium"
+     ]
+    },
+    {
+     "perfumeKey": "T012",
+     "score": 0.7901228191406839,
+     "similarity": 0.8440975768229821,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.7961859530458314,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "oakmoss"
+     ]
+    },
+    {
+     "perfumeKey": "T011",
+     "score": 0.7898402384030565,
+     "similarity": 0.8437835982256183,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.7956721698865088,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "musk",
+      "patchouli"
+     ]
+    },
+    {
+     "perfumeKey": "T015",
+     "score": 0.6689214277512086,
+     "similarity": 0.7094293641680095,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.5758197868831492,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "green tea"
+     ]
+    },
+    {
+     "perfumeKey": "T001",
+     "score": 0.6672703910886342,
+     "similarity": 0.7075948789873713,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.5728179020421048,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "osmanthus"
+     ]
+    },
+    {
+     "perfumeKey": "T013",
+     "score": 0.6524532847310668,
+     "similarity": 0.6911314274789631,
+     "accordSim": 0.919387271329933,
+     "noteMatch": 0.5458777086647094,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 56.446088888888895
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 13.479744444444446
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "musk",
+      "jasmine"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "선호 둘 + 불호 둘",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 3.0
+    },
+    {
+     "noteKey": "osmanthus",
+     "layer": "middle",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "sandalwood",
+     "layer": "base",
+     "intensity": 0.5
+    }
+   ],
+   "disliked": [
+    "musk",
+    "oud"
+   ],
+   "preferred": [
+    "woody",
+    "citrus"
+   ],
+   "k": 10,
+   "displayRatios": [
+    {
+     "accord": "citrus",
+     "percent": 54
+    },
+    {
+     "accord": "floral",
+     "percent": 13
+    },
+    {
+     "accord": "woody",
+     "percent": 11
+    },
+    {
+     "accord": "fresh",
+     "percent": 9
+    },
+    {
+     "accord": "green",
+     "percent": 3
+    },
+    {
+     "accord": "fruity",
+     "percent": 2
+    },
+    {
+     "accord": "powdery",
+     "percent": 2
+    },
+    {
+     "accord": "sweet",
+     "percent": 2
+    },
+    {
+     "accord": "spicy",
+     "percent": 2
+    },
+    {
+     "accord": "earthy",
+     "percent": 1
+    },
+    {
+     "accord": "chypre",
+     "percent": 1
+    }
+   ],
+   "balanceHints": [],
+   "recommendations": [
+    {
+     "perfumeKey": "T001",
+     "score": 0.8413270426243717,
+     "similarity": 0.8768367140270797,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.8513494354762685,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "jasmine",
+      "white musk"
+     ]
+    },
+    {
+     "perfumeKey": "T004",
+     "score": 0.6273032375893253,
+     "similarity": 0.6390324862103615,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4622152445034567,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "cedarwood",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T009",
+     "score": 0.6271119423456124,
+     "similarity": 0.6388199359395694,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4618674349694333,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "patchouli",
+      "pink pepper"
+     ]
+    },
+    {
+     "perfumeKey": "T005",
+     "score": 0.6271119423456124,
+     "similarity": 0.6388199359395694,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4618674349694333,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "vetiver",
+      "grapefruit"
+     ]
+    },
+    {
+     "perfumeKey": "T010",
+     "score": 0.6271119423456124,
+     "similarity": 0.6388199359395694,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4618674349694333,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "patchouli",
+      "geranium"
+     ]
+    },
+    {
+     "perfumeKey": "T012",
+     "score": 0.6138975007145806,
+     "similarity": 0.6241372230162006,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.4378411774584662,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "rose",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T017",
+     "score": 0.5603505392925943,
+     "similarity": 0.5646405992139937,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.3404830657821275,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "cedarwood",
+      "grapefruit",
+      "lavender"
+     ]
+    },
+    {
+     "perfumeKey": "T016",
+     "score": 0.5603505392925943,
+     "similarity": 0.5646405992139937,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.3404830657821275,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "cedarwood",
+      "vetiver",
+      "cardamom"
+     ]
+    },
+    {
+     "perfumeKey": "T015",
+     "score": 0.5266023611295171,
+     "similarity": 0.5271426234772412,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.2791227418492599,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "rose",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T018",
+     "score": 0.4975387455831018,
+     "similarity": 0.4948497173145575,
+     "accordSim": 0.9168881517497832,
+     "noteMatch": 0.22627980449214122,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 54.609
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 12.600344444444444
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.8094
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "cardamom",
+      "vanilla"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "노트 하나",
+   "blend": [
+    {
+     "noteKey": "bergamot",
+     "layer": "top",
+     "intensity": 1.0
+    }
+   ],
+   "disliked": [],
+   "preferred": [],
+   "k": 10,
+   "displayRatios": [
+    {
+     "accord": "citrus",
+     "percent": 66
+    },
+    {
+     "accord": "fresh",
+     "percent": 15
+    },
+    {
+     "accord": "woody",
+     "percent": 11
+    },
+    {
+     "accord": "green",
+     "percent": 4
+    },
+    {
+     "accord": "spicy",
+     "percent": 2
+    },
+    {
+     "accord": "floral",
+     "percent": 1
+    },
+    {
+     "accord": "smoky",
+     "percent": 1
+    }
+   ],
+   "balanceHints": [
+    "EMPTY_LAYER:middle",
+    "EMPTY_LAYER:base",
+    "DOMINANT"
+   ],
+   "recommendations": [
+    {
+     "perfumeKey": "T023",
+     "score": 0.7248800997130971,
+     "similarity": 0.7248800997130971,
+     "accordSim": 0.836999820094487,
+     "noteMatch": 0.6535311867431217,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 65.20506520506521
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 15.321715321715322
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.958910958910959
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "amber",
+      "incense"
+     ]
+    },
+    {
+     "perfumeKey": "T030",
+     "score": 0.7242481530396598,
+     "similarity": 0.7242481530396598,
+     "accordSim": 0.836999820094487,
+     "noteMatch": 0.6524970921865881,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 65.20506520506521
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 15.321715321715322
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.958910958910959
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "musk",
+      "hinoki",
+      "sea notes"
+     ]
+    },
+    {
+     "perfumeKey": "T001",
+     "score": 0.7156539758211415,
+     "similarity": 0.7156539758211415,
+     "accordSim": 0.836999820094487,
+     "noteMatch": 0.6384338931017399,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 65.20506520506521
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 15.321715321715322
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.958910958910959
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "lemon",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T015",
+     "score": 0.7022957338110808,
+     "similarity": 0.7022957338110808,
+     "accordSim": 0.836999820094487,
+     "noteMatch": 0.6165749516307315,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 65.20506520506521
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 15.321715321715322
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.958910958910959
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T028",
+     "score": 0.7020496464203061,
+     "similarity": 0.7020496464203061,
+     "accordSim": 0.836999820094487,
+     "noteMatch": 0.6161722631730999,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 65.20506520506521
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 15.321715321715322
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.958910958910959
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "musk",
+      "iris"
+     ]
+    },
+    {
+     "perfumeKey": "T033",
+     "score": 0.7018364329212287,
+     "similarity": 0.7018364329212287,
+     "accordSim": 0.836999820094487,
+     "noteMatch": 0.6158233683564279,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 65.20506520506521
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 15.321715321715322
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.958910958910959
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "musk",
+      "jasmine",
+      "vanilla"
+     ]
+    },
+    {
+     "perfumeKey": "T021",
+     "score": 0.7015945058565757,
+     "similarity": 0.7015945058565757,
+     "accordSim": 0.836999820094487,
+     "noteMatch": 0.6154274877051776,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 65.20506520506521
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 15.321715321715322
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.958910958910959
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "lavender",
+      "oakmoss",
+      "geranium"
+     ]
+    },
+    {
+     "perfumeKey": "T036",
+     "score": 0.7015945058565757,
+     "similarity": 0.7015945058565757,
+     "accordSim": 0.836999820094487,
+     "noteMatch": 0.6154274877051776,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 65.20506520506521
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 15.321715321715322
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.958910958910959
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "patchouli",
+      "vetiver"
+     ]
+    },
+    {
+     "perfumeKey": "T025",
+     "score": 0.7006952926296608,
+     "similarity": 0.7006952926296608,
+     "accordSim": 0.836999820094487,
+     "noteMatch": 0.613956047879317,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 65.20506520506521
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 15.321715321715322
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.958910958910959
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "lemon",
+      "musk",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T027",
+     "score": 0.7004566997186227,
+     "similarity": 0.7004566997186227,
+     "accordSim": 0.836999820094487,
+     "noteMatch": 0.6135656231158001,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 65.20506520506521
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 15.321715321715322
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 10.958910958910959
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "lemon",
+      "vetiver",
+      "grapefruit"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "베이스 비고 우디·그린",
+   "blend": [
+    {
+     "noteKey": "cardamom",
+     "layer": "top",
+     "intensity": 0.5
+    },
+    {
+     "noteKey": "lavender",
+     "layer": "middle",
+     "intensity": 3.0
+    },
+    {
+     "noteKey": "cedarwood",
+     "layer": "middle",
+     "intensity": 1.0
+    }
+   ],
+   "disliked": [],
+   "preferred": [],
+   "k": 10,
+   "displayRatios": [
+    {
+     "accord": "fresh",
+     "percent": 40
+    },
+    {
+     "accord": "spicy",
+     "percent": 22
+    },
+    {
+     "accord": "fougère",
+     "percent": 13
+    },
+    {
+     "accord": "woody",
+     "percent": 12
+    },
+    {
+     "accord": "green",
+     "percent": 6
+    },
+    {
+     "accord": "floral",
+     "percent": 2
+    },
+    {
+     "accord": "creamy",
+     "percent": 1
+    },
+    {
+     "accord": "sweet",
+     "percent": 1
+    },
+    {
+     "accord": "smoky",
+     "percent": 1
+    },
+    {
+     "accord": "earthy",
+     "percent": 1
+    },
+    {
+     "accord": "chypre",
+     "percent": 1
+    }
+   ],
+   "balanceHints": [
+    "EMPTY_LAYER:base"
+   ],
+   "recommendations": [
+    {
+     "perfumeKey": "T016",
+     "score": 0.39715156620673314,
+     "similarity": 0.39715156620673314,
+     "accordSim": 0.31011748686532764,
+     "noteMatch": 0.4525368894239911,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 38.18792384041906
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 11.899992855553174
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 2.233611855648396
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "cardamom",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "cedarwood",
+       "layer": "middle",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "lemon",
+      "vetiver"
+     ]
+    },
+    {
+     "perfumeKey": "T017",
+     "score": 0.3559435643068934,
+     "similarity": 0.3559435643068934,
+     "accordSim": 0.31011748686532764,
+     "noteMatch": 0.38510561358788986,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 38.18792384041906
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 11.899992855553174
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 2.233611855648396
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lavender",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "cedarwood",
+       "layer": "middle",
+       "match": "other_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "lemon",
+      "grapefruit"
+     ]
+    },
+    {
+     "perfumeKey": "T020",
+     "score": 0.3435660120746665,
+     "similarity": 0.3435660120746665,
+     "accordSim": 0.31011748686532764,
+     "noteMatch": 0.36485143720788216,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 38.18792384041906
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 11.899992855553174
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 2.233611855648396
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lavender",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "cedarwood",
+       "layer": "middle",
+       "match": "other_layer"
+      }
+     ],
+     "missingNotes": [
+      "lemon",
+      "musk",
+      "sea notes"
+     ]
+    },
+    {
+     "perfumeKey": "T044",
+     "score": 0.30365394737605095,
+     "similarity": 0.30365394737605095,
+     "accordSim": 0.6437510195397522,
+     "noteMatch": 0.08722853781733197,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 21.053,
+       "blendPct": 38.18792384041906
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 26.316,
+       "blendPct": 11.899992855553174
+      },
+      {
+       "accord": "spicy",
+       "perfumePct": 10.526,
+       "blendPct": 22.10002958889875
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "cedarwood",
+       "layer": "middle",
+       "match": "other_layer"
+      }
+     ],
+     "missingNotes": [
+      "lemon",
+      "rose"
+     ]
+    },
+    {
+     "perfumeKey": "T034",
+     "score": 0.29099467830564124,
+     "similarity": 0.29099467830564124,
+     "accordSim": 0.31011748686532764,
+     "noteMatch": 0.27882561831311353,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 38.18792384041906
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 11.899992855553174
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 2.233611855648396
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "cardamom",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "cedarwood",
+       "layer": "middle",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "musk",
+      "iris"
+     ]
+    },
+    {
+     "perfumeKey": "T018",
+     "score": 0.2740606403876906,
+     "similarity": 0.2740606403876906,
+     "accordSim": 0.31011748686532764,
+     "noteMatch": 0.25111537444737614,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 38.18792384041906
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 11.899992855553174
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 2.233611855648396
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "cardamom",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "cedarwood",
+       "layer": "middle",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "vanilla"
+     ]
+    },
+    {
+     "perfumeKey": "T031",
+     "score": 0.2739149339494257,
+     "similarity": 0.2739149339494257,
+     "accordSim": 0.31011748686532764,
+     "noteMatch": 0.25087694573021535,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 38.18792384041906
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 11.899992855553174
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 2.233611855648396
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "cardamom",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "cedarwood",
+       "layer": "middle",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "patchouli",
+      "amber"
+     ]
+    },
+    {
+     "perfumeKey": "T024",
+     "score": 0.1723336135580321,
+     "similarity": 0.1723336135580321,
+     "accordSim": 0.31011748686532764,
+     "noteMatch": 0.08465296690793497,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 38.18792384041906
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 11.899992855553174
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 2.233611855648396
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "cedarwood",
+       "layer": "middle",
+       "match": "other_layer"
+      }
+     ],
+     "missingNotes": [
+      "musk",
+      "fig",
+      "fig leaf"
+     ]
+    },
+    {
+     "perfumeKey": "T004",
+     "score": 0.169334169552555,
+     "similarity": 0.169334169552555,
+     "accordSim": 0.31011748686532764,
+     "noteMatch": 0.07974478580806339,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 38.18792384041906
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 11.899992855553174
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 2.233611855648396
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "cedarwood",
+       "layer": "middle",
+       "match": "other_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "lemon",
+      "rose"
+     ]
+    },
+    {
+     "perfumeKey": "T008",
+     "score": 0.16715385510177377,
+     "similarity": 0.16715385510177377,
+     "accordSim": 0.31011748686532764,
+     "noteMatch": 0.07617699852496679,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 38.18792384041906
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 11.899992855553174
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 2.233611855648396
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "cedarwood",
+       "layer": "middle",
+       "match": "other_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "lemon",
+      "rose"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "층마다 3개",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 3.0
+    },
+    {
+     "noteKey": "bergamot",
+     "layer": "top",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "grapefruit",
+     "layer": "top",
+     "intensity": 0.5
+    },
+    {
+     "noteKey": "rose",
+     "layer": "middle",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "jasmine",
+     "layer": "middle",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "osmanthus",
+     "layer": "middle",
+     "intensity": 0.5
+    },
+    {
+     "noteKey": "sandalwood",
+     "layer": "base",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "musk",
+     "layer": "base",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "vanilla",
+     "layer": "base",
+     "intensity": 3.0
+    }
+   ],
+   "disliked": [],
+   "preferred": [],
+   "k": 10,
+   "displayRatios": [
+    {
+     "accord": "citrus",
+     "percent": 37
+    },
+    {
+     "accord": "floral",
+     "percent": 14
+    },
+    {
+     "accord": "sweet",
+     "percent": 12
+    },
+    {
+     "accord": "woody",
+     "percent": 8
+    },
+    {
+     "accord": "fresh",
+     "percent": 8
+    },
+    {
+     "accord": "powdery",
+     "percent": 6
+    },
+    {
+     "accord": "creamy",
+     "percent": 3
+    },
+    {
+     "accord": "gourmand",
+     "percent": 3
+    },
+    {
+     "accord": "oriental",
+     "percent": 2
+    },
+    {
+     "accord": "green",
+     "percent": 2
+    },
+    {
+     "accord": "fruity",
+     "percent": 1
+    },
+    {
+     "accord": "spicy",
+     "percent": 1
+    },
+    {
+     "accord": "resinous",
+     "percent": 1
+    },
+    {
+     "accord": "earthy",
+     "percent": 1
+    },
+    {
+     "accord": "chypre",
+     "percent": 1
+    }
+   ],
+   "balanceHints": [],
+   "recommendations": [
+    {
+     "perfumeKey": "T001",
+     "score": 0.9517212736428192,
+     "similarity": 0.9517212736428192,
+     "accordSim": 0.9112310517931925,
+     "noteMatch": 0.9774877784562178,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 35.30541420956731
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 14.497083814079602
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 8.35217047590766
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "grapefruit",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "jasmine",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "musk",
+       "layer": "base",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "white musk"
+     ]
+    },
+    {
+     "perfumeKey": "T006",
+     "score": 0.9162079317872954,
+     "similarity": 0.9162079317872954,
+     "accordSim": 0.9112310517931925,
+     "noteMatch": 0.9193750372380881,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 35.30541420956731
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 14.497083814079602
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 8.35217047590766
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "grapefruit",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "jasmine",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "vanilla",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "orange blossom"
+     ]
+    },
+    {
+     "perfumeKey": "T033",
+     "score": 0.9044245195995683,
+     "similarity": 0.9044245195995683,
+     "accordSim": 0.9112310517931925,
+     "noteMatch": 0.9000930900218073,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 35.30541420956731
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 14.497083814079602
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 8.35217047590766
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "grapefruit",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "jasmine",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "musk",
+       "layer": "base",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "vanilla",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "tuberose"
+     ]
+    },
+    {
+     "perfumeKey": "T013",
+     "score": 0.8758089360882749,
+     "similarity": 0.8758089360882749,
+     "accordSim": 0.9112310517931925,
+     "noteMatch": 0.8532675897306,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 35.30541420956731
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 14.497083814079602
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 8.35217047590766
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "grapefruit",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "jasmine",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "musk",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "peony"
+     ]
+    },
+    {
+     "perfumeKey": "T012",
+     "score": 0.8426358954509164,
+     "similarity": 0.8426358954509164,
+     "accordSim": 0.9112310517931925,
+     "noteMatch": 0.7989844323240135,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 35.30541420956731
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 14.497083814079602
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 8.35217047590766
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "grapefruit",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "jasmine",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "oakmoss"
+     ]
+    },
+    {
+     "perfumeKey": "T011",
+     "score": 0.8421788841607603,
+     "similarity": 0.8421788841607603,
+     "accordSim": 0.9112310517931925,
+     "noteMatch": 0.7982365956673941,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 35.30541420956731
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 14.497083814079602
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 8.35217047590766
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "grapefruit",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "jasmine",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "musk",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "patchouli"
+     ]
+    },
+    {
+     "perfumeKey": "T005",
+     "score": 0.8102261588616902,
+     "similarity": 0.8102261588616902,
+     "accordSim": 0.9112310517931925,
+     "noteMatch": 0.7459503179052797,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 35.30541420956731
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 14.497083814079602
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 8.35217047590766
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "grapefruit",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "jasmine",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "vetiver"
+     ]
+    },
+    {
+     "perfumeKey": "T025",
+     "score": 0.7988376440942495,
+     "similarity": 0.7988376440942495,
+     "accordSim": 0.9112310517931925,
+     "noteMatch": 0.7273145664676495,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 35.30541420956731
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 14.497083814079602
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 8.35217047590766
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "grapefruit",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "jasmine",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "musk",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "green tea"
+     ]
+    },
+    {
+     "perfumeKey": "T015",
+     "score": 0.7904138281847981,
+     "similarity": 0.7904138281847981,
+     "accordSim": 0.9112310517931925,
+     "noteMatch": 0.7135301404340016,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 35.30541420956731
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 14.497083814079602
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 8.35217047590766
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "bergamot",
+       "layer": "top",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "grapefruit",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "jasmine",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "green tea"
+     ]
+    },
+    {
+     "perfumeKey": "T026",
+     "score": 0.6950963679046479,
+     "similarity": 0.6950963679046479,
+     "accordSim": 0.9112310517931925,
+     "noteMatch": 0.5575561145210287,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 35.30541420956731
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 14.497083814079602
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 8.35217047590766
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "rose",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "jasmine",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "osmanthus",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "sandalwood",
+       "layer": "base",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "musk",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "mandarin orange"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "검색 전용 노트",
+   "blend": [
+    {
+     "noteKey": "hinoki",
+     "layer": "middle",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "vetiver",
+     "layer": "base",
+     "intensity": 1.0
+    }
+   ],
+   "disliked": [],
+   "preferred": [],
+   "k": 10,
+   "displayRatios": [
+    {
+     "accord": "woody",
+     "percent": 39
+    },
+    {
+     "accord": "earthy",
+     "percent": 11
+    },
+    {
+     "accord": "fresh",
+     "percent": 11
+    },
+    {
+     "accord": "floral",
+     "percent": 10
+    },
+    {
+     "accord": "chypre",
+     "percent": 8
+    },
+    {
+     "accord": "smoky",
+     "percent": 7
+    },
+    {
+     "accord": "green",
+     "percent": 5
+    },
+    {
+     "accord": "spicy",
+     "percent": 4
+    },
+    {
+     "accord": "powdery",
+     "percent": 2
+    },
+    {
+     "accord": "citrus",
+     "percent": 1
+    },
+    {
+     "accord": "resinous",
+     "percent": 1
+    },
+    {
+     "accord": "fougère",
+     "percent": 1
+    }
+   ],
+   "balanceHints": [
+    "EMPTY_LAYER:top",
+    "ONE_FAMILY"
+   ],
+   "recommendations": [
+    {
+     "perfumeKey": "T029",
+     "score": 0.6164002311316236,
+     "similarity": 0.6164002311316236,
+     "accordSim": 0.3357831350332584,
+     "noteMatch": 0.7949747468305832,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 10.828694585652709
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 9.95894502052749
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 40.256729871635066
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "hinoki",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "vetiver",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "cedarwood",
+      "yuzu"
+     ]
+    },
+    {
+     "perfumeKey": "T030",
+     "score": 0.41121088685356355,
+     "similarity": 0.41121088685356355,
+     "accordSim": 0.3357831350332584,
+     "noteMatch": 0.4592103652846668,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 10.828694585652709
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 9.95894502052749
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 40.256729871635066
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "hinoki",
+       "layer": "middle",
+       "match": "same_layer"
+      },
+      {
+       "noteKey": "vetiver",
+       "layer": "base",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "musk",
+      "sea notes"
+     ]
+    },
+    {
+     "perfumeKey": "T002",
+     "score": 0.399781354006194,
+     "similarity": 0.399781354006194,
+     "accordSim": 0.8865806245873562,
+     "noteMatch": 0.09000000000000001,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "woody",
+       "perfumePct": 72.34,
+       "blendPct": 40.256729871635066
+      },
+      {
+       "accord": "smoky",
+       "perfumePct": 12.766,
+       "blendPct": 6.91674654162673
+      },
+      {
+       "accord": "spicy",
+       "perfumePct": 4.255,
+       "blendPct": 4.014297992851004
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "hinoki",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "vetiver",
+       "layer": "base",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "lemon",
+      "patchouli"
+     ]
+    },
+    {
+     "perfumeKey": "T036",
+     "score": 0.3523847744715575,
+     "similarity": 0.3523847744715575,
+     "accordSim": 0.3357831350332584,
+     "noteMatch": 0.3629494541141115,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 10.828694585652709
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 9.95894502052749
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 40.256729871635066
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "hinoki",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "vetiver",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "rose",
+      "patchouli"
+     ]
+    },
+    {
+     "perfumeKey": "T005",
+     "score": 0.35219150980345776,
+     "similarity": 0.35219150980345776,
+     "accordSim": 0.3357831350332584,
+     "noteMatch": 0.36263320283903916,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 10.828694585652709
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 9.95894502052749
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 40.256729871635066
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "hinoki",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "vetiver",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "lemon",
+      "rose"
+     ]
+    },
+    {
+     "perfumeKey": "T016",
+     "score": 0.35219150980345776,
+     "similarity": 0.35219150980345776,
+     "accordSim": 0.3357831350332584,
+     "noteMatch": 0.36263320283903916,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 10.828694585652709
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 9.95894502052749
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 40.256729871635066
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "hinoki",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "vetiver",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "lemon",
+      "cedarwood"
+     ]
+    },
+    {
+     "perfumeKey": "T027",
+     "score": 0.35171546543412757,
+     "similarity": 0.35171546543412757,
+     "accordSim": 0.3357831350332584,
+     "noteMatch": 0.3618542211437715,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 10.828694585652709
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 9.95894502052749
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 40.256729871635066
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "hinoki",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "vetiver",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "lemon",
+      "bergamot",
+      "grapefruit"
+     ]
+    },
+    {
+     "perfumeKey": "T044",
+     "score": 0.3145550692005003,
+     "similarity": 0.3145550692005003,
+     "accordSim": 0.6674273208012866,
+     "noteMatch": 0.09000000000000001,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "woody",
+       "perfumePct": 26.316,
+       "blendPct": 40.256729871635066
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 21.053,
+       "blendPct": 10.828694585652709
+      },
+      {
+       "accord": "green",
+       "perfumePct": 15.789,
+       "blendPct": 5.368397315801342
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "hinoki",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "vetiver",
+       "layer": "base",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "lemon",
+      "rose",
+      "cedarwood"
+     ]
+    },
+    {
+     "perfumeKey": "T001",
+     "score": 0.1855823302907116,
+     "similarity": 0.1855823302907116,
+     "accordSim": 0.3357831350332584,
+     "noteMatch": 0.09000000000000001,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 10.828694585652709
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 9.95894502052749
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 40.256729871635066
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "hinoki",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "vetiver",
+       "layer": "base",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "lemon",
+      "bergamot"
+     ]
+    },
+    {
+     "perfumeKey": "T018",
+     "score": 0.1855823302907116,
+     "similarity": 0.1855823302907116,
+     "accordSim": 0.3357831350332584,
+     "noteMatch": 0.09000000000000001,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 10.828694585652709
+      },
+      {
+       "accord": "floral",
+       "perfumePct": 30.435,
+       "blendPct": 9.95894502052749
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 40.256729871635066
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "hinoki",
+       "layer": "middle",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "vetiver",
+       "layer": "base",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "cardamom"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "멀리 떨어진 두 계열",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "amber",
+     "layer": "base",
+     "intensity": 1.0
+    }
+   ],
+   "disliked": [],
+   "preferred": [],
+   "k": 10,
+   "displayRatios": [
+    {
+     "accord": "citrus",
+     "percent": 38
+    },
+    {
+     "accord": "resinous",
+     "percent": 24
+    },
+    {
+     "accord": "spicy",
+     "percent": 15
+    },
+    {
+     "accord": "oriental",
+     "percent": 7
+    },
+    {
+     "accord": "fresh",
+     "percent": 6
+    },
+    {
+     "accord": "woody",
+     "percent": 4
+    },
+    {
+     "accord": "smoky",
+     "percent": 4
+    },
+    {
+     "accord": "green",
+     "percent": 2
+    }
+   ],
+   "balanceHints": [
+    "EMPTY_LAYER:middle",
+    "FAR_FAMILIES"
+   ],
+   "recommendations": [
+    {
+     "perfumeKey": "T023",
+     "score": 0.5720923789423837,
+     "similarity": 0.5720923789423837,
+     "accordSim": 0.6476791878754228,
+     "noteMatch": 0.5239916823486317,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 37.285131357434324
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 5.687797156101421
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 4.416297791851103
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      },
+      {
+       "noteKey": "amber",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "bergamot",
+      "incense"
+     ]
+    },
+    {
+     "perfumeKey": "T018",
+     "score": 0.5108335240975451,
+     "similarity": 0.5108335240975451,
+     "accordSim": 0.6476791878754228,
+     "noteMatch": 0.42374991987525934,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 37.285131357434324
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 5.687797156101421
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 4.416297791851103
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "amber",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "cardamom"
+     ]
+    },
+    {
+     "perfumeKey": "T031",
+     "score": 0.51058764870391,
+     "similarity": 0.51058764870391,
+     "accordSim": 0.6476791878754228,
+     "noteMatch": 0.4233475783220383,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 37.285131357434324
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 5.687797156101421
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 4.416297791851103
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "amber",
+       "layer": "base",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "patchouli",
+      "cardamom"
+     ]
+    },
+    {
+     "perfumeKey": "T001",
+     "score": 0.37543781539175625,
+     "similarity": 0.37543781539175625,
+     "accordSim": 0.6476791878754228,
+     "noteMatch": 0.2021933056294231,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 37.285131357434324
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 5.687797156101421
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 4.416297791851103
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "bergamot",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T044",
+     "score": 0.36588698417691073,
+     "similarity": 0.36588698417691073,
+     "accordSim": 0.6202931535613233,
+     "noteMatch": 0.20399214911410274,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 26.316,
+       "blendPct": 37.285131357434324
+      },
+      {
+       "accord": "spicy",
+       "perfumePct": 10.526,
+       "blendPct": 14.88914255542872
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 21.053,
+       "blendPct": 5.687797156101421
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "cedarwood"
+     ]
+    },
+    {
+     "perfumeKey": "T035",
+     "score": 0.3633157548043283,
+     "similarity": 0.3633157548043283,
+     "accordSim": 0.6476791878754228,
+     "noteMatch": 0.1823572064863592,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 37.285131357434324
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 5.687797156101421
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 4.416297791851103
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "musk",
+      "grapefruit",
+      "peach"
+     ]
+    },
+    {
+     "perfumeKey": "T004",
+     "score": 0.3571930685632886,
+     "similarity": 0.3571930685632886,
+     "accordSim": 0.6476791878754228,
+     "noteMatch": 0.1723382653646578,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 37.285131357434324
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 5.687797156101421
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 4.416297791851103
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "cedarwood"
+     ]
+    },
+    {
+     "perfumeKey": "T009",
+     "score": 0.3571245877684109,
+     "similarity": 0.3571245877684109,
+     "accordSim": 0.6476791878754228,
+     "noteMatch": 0.17222620588213064,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 37.285131357434324
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 5.687797156101421
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 4.416297791851103
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "patchouli"
+     ]
+    },
+    {
+     "perfumeKey": "T017",
+     "score": 0.3571245877684109,
+     "similarity": 0.3571245877684109,
+     "accordSim": 0.6476791878754228,
+     "noteMatch": 0.17222620588213064,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 37.285131357434324
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 5.687797156101421
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 4.416297791851103
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "cedarwood",
+      "grapefruit"
+     ]
+    },
+    {
+     "perfumeKey": "T005",
+     "score": 0.3571245877684109,
+     "similarity": 0.3571245877684109,
+     "accordSim": 0.6476791878754228,
+     "noteMatch": 0.17222620588213064,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 37.285131357434324
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 5.687797156101421
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 4.416297791851103
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "vetiver"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "전체 순위",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 1.0
+    }
+   ],
+   "disliked": [],
+   "preferred": [],
+   "k": 100,
+   "displayRatios": [
+    {
+     "accord": "citrus",
+     "percent": 77
+    },
+    {
+     "accord": "fresh",
+     "percent": 11
+    },
+    {
+     "accord": "woody",
+     "percent": 7
+    },
+    {
+     "accord": "green",
+     "percent": 3
+    },
+    {
+     "accord": "spicy",
+     "percent": 2
+    }
+   ],
+   "balanceHints": [
+    "EMPTY_LAYER:middle",
+    "EMPTY_LAYER:base",
+    "DOMINANT"
+   ],
+   "recommendations": [
+    {
+     "perfumeKey": "T001",
+     "score": 0.7645698136629824,
+     "similarity": 0.7645698136629824,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.7291804981589913,
+     "grade": "VERY_SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "bergamot",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T035",
+     "score": 0.7208533802709962,
+     "similarity": 0.7208533802709962,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.6576445162448321,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "musk",
+      "grapefruit",
+      "peach"
+     ]
+    },
+    {
+     "perfumeKey": "T044",
+     "score": 0.719687367437385,
+     "similarity": 0.719687367437385,
+     "accordSim": 0.6945753167579443,
+     "noteMatch": 0.735667763324302,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 26.316,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 21.053,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 26.316,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "rose",
+      "cedarwood"
+     ]
+    },
+    {
+     "perfumeKey": "T004",
+     "score": 0.6987728104449352,
+     "similarity": 0.6987728104449352,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.6215126747112778,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "cedarwood"
+     ]
+    },
+    {
+     "perfumeKey": "T009",
+     "score": 0.6985258445032697,
+     "similarity": 0.6985258445032697,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.6211085486249159,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "patchouli"
+     ]
+    },
+    {
+     "perfumeKey": "T017",
+     "score": 0.6985258445032697,
+     "similarity": 0.6985258445032697,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.6211085486249159,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "cedarwood",
+      "grapefruit"
+     ]
+    },
+    {
+     "perfumeKey": "T005",
+     "score": 0.6985258445032697,
+     "similarity": 0.6985258445032697,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.6211085486249159,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "vetiver"
+     ]
+    },
+    {
+     "perfumeKey": "T016",
+     "score": 0.6985258445032697,
+     "similarity": 0.6985258445032697,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.6211085486249159,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "cedarwood",
+      "vetiver"
+     ]
+    },
+    {
+     "perfumeKey": "T014",
+     "score": 0.6985258445032697,
+     "similarity": 0.6985258445032697,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.6211085486249159,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "rose",
+      "musk"
+     ]
+    },
+    {
+     "perfumeKey": "T025",
+     "score": 0.6979421430129018,
+     "similarity": 0.6979421430129018,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.6201534007315868,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "musk",
+      "jasmine"
+     ]
+    },
+    {
+     "perfumeKey": "T027",
+     "score": 0.6976988096582019,
+     "similarity": 0.6976988096582019,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.6197552188784414,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "vetiver",
+      "grapefruit"
+     ]
+    },
+    {
+     "perfumeKey": "T012",
+     "score": 0.6814393117116219,
+     "similarity": 0.6814393117116219,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.5931487676931289,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "bergamot",
+      "rose"
+     ]
+    },
+    {
+     "perfumeKey": "T011",
+     "score": 0.6812553515715611,
+     "similarity": 0.6812553515715611,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.5928477420093929,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "bergamot",
+      "rose"
+     ]
+    },
+    {
+     "perfumeKey": "T020",
+     "score": 0.6811888750318842,
+     "similarity": 0.6811888750318842,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.5927389622171944,
+     "grade": "SIMILAR",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_layer"
+      }
+     ],
+     "missingNotes": [
+      "musk",
+      "cedarwood",
+      "lavender"
+     ]
+    },
+    {
+     "perfumeKey": "T019",
+     "score": 0.37395950923248766,
+     "similarity": 0.37395950923248766,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.09,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "musk",
+      "vanilla"
+     ]
+    },
+    {
+     "perfumeKey": "T036",
+     "score": 0.37395950923248766,
+     "similarity": 0.37395950923248766,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.09,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "bergamot",
+      "rose",
+      "patchouli"
+     ]
+    },
+    {
+     "perfumeKey": "T023",
+     "score": 0.37395950923248766,
+     "similarity": 0.37395950923248766,
+     "accordSim": 0.820181595169254,
+     "noteMatch": 0.09,
+     "grade": "REFERENCE",
+     "sharedAccords": [
+      {
+       "accord": "citrus",
+       "perfumePct": 43.478,
+       "blendPct": 74.5703
+      },
+      {
+       "accord": "fresh",
+       "perfumePct": 17.391,
+       "blendPct": 11.3756
+      },
+      {
+       "accord": "woody",
+       "perfumePct": 8.696,
+       "blendPct": 7.201499999999999
+      }
+     ],
+     "matchedNotes": [
+      {
+       "noteKey": "lemon",
+       "layer": "top",
+       "match": "same_family"
+      }
+     ],
+     "missingNotes": [
+      "sandalwood",
+      "bergamot",
+      "amber"
+     ]
+    }
+   ]
+  }
+ ],
+ "errors": [
+  {
+   "name": "빈 조합",
+   "blend": [],
+   "error": "EMPTY_BLEND"
+  },
+  {
+   "name": "한 층에 4개",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "bergamot",
+     "layer": "top",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "grapefruit",
+     "layer": "top",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "mandarin orange",
+     "layer": "top",
+     "intensity": 1.0
+    }
+   ],
+   "error": "LAYER_LIMIT"
+  },
+  {
+   "name": "같은 노트 두 번",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 1.0
+    },
+    {
+     "noteKey": "lemon",
+     "layer": "middle",
+     "intensity": 1.0
+    }
+   ],
+   "error": "DUPLICATE_NOTE"
+  },
+  {
+   "name": "고를 수 없는 노트",
+   "blend": [
+    {
+     "noteKey": "tuberose",
+     "layer": "middle",
+     "intensity": 1.0
+    }
+   ],
+   "error": "NOTE_NOT_FOUND"
+  },
+  {
+   "name": "없는 노트",
+   "blend": [
+    {
+     "noteKey": "unobtainium",
+     "layer": "middle",
+     "intensity": 1.0
+    }
+   ],
+   "error": "NOTE_NOT_FOUND"
+  },
+  {
+   "name": "잘못된 강도 (예전 강 1.5)",
+   "blend": [
+    {
+     "noteKey": "lemon",
+     "layer": "top",
+     "intensity": 1.5
+    }
+   ],
+   "error": "BAD_BLEND_NOTE"
+  }
+ ]
+}

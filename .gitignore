@@ -1,0 +1,54 @@
+pipeline/data/raw/
+.env
+# 안드로이드: 빌드 결과물, 내 컴퓨터 SDK 경로, 앱 서명 키
+.gradle/
+build/
+local.properties
+*.jks
+*.keystore
+pipeline/data/out/
+# 카탈로그(실제·샘플·빌드 자리), 실제 카탈로그 받기 기록(dbCatalogFetch), 쓰다 남은 임시 파일 — 모두 커밋 안 함
+app/assets/catalog/*.json.gz
+app/assets/catalog/*.release.json
+app/assets/catalog/*.tmp
+app/public/catalog.json.gz
+app/public/*.tmp
+# Expo 앱
+node_modules/
+.expo/
+dist/
+playwright-report/
+test-results/
+__pycache__/
+.pytest_cache/
+.run-lock/
+
+# 공개 사본: 비밀·로그(비공개 저장소 맨 위 .gitignore에서)
+# 비밀 정보
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 실제 데이터(공개 저장소에 두지 않음)
+pipeline/data/
+
+# 다시 만들 수 있는 것
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+coverage/
+.gradle/
+
+# 로그
+*.log
+test-log*.txt
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

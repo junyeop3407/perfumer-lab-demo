@@ -1,0 +1,57 @@
+<!doctype html>
+<!--
+  웹 첫 화면 틀 (Expo 기본 틀과 같고 두 가지만 다름, 2026-11-17).
+  1. style="--css-interop-darkMode: media": 라이트·다크는 시스템 설정을 따른다(tailwind darkMode 'media').
+     개발 서버(npx expo start)는 CSS를 JS가 나중에 넣는데, 그때 react-native-css-interop(color-scheme.js)이
+     "기다렸다가 손으로 정하는" 길로 가서 'Cannot manually set color scheme, as dark mode is type media' 오류를 냈다.
+     CSS가 넣는 것과 같은 값을 처음부터 두면 그 길로 가지 않는다(내보낸 빌드는 원래 CSS가 먼저라 같음).
+     tailwind.config.js의 darkMode를 바꾸면 여기도 같이 바꾼다. 확인: tests/devweb/first-open.spec.ts
+  2. lang="ko": 화면 읽기·번역이 한국어로 알아듣게.
+-->
+<html lang="ko" style="--css-interop-darkMode: media">
+  <head>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>%WEB_TITLE%</title>
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+    <!--
+      Plan B 공개 전 필수 수정 (a) (docs/plan_b_portfolio.md 6-7, 2026-11-18): 한국어 낱말 중간 줄바꿈 막기.
+      keep-all: 띄어쓰기에서만 줄을 바꾼다. overflow-wrap: anywhere: 그래도 칸보다 긴 덩어리(긴 영어·URL)는 칸 안에서 자른다
+      (가로로 늘어선 칸 안에서도 줄어들 수 있게 break-word가 아니라 anywhere).
+      웹 전용 파일이라 폰(네이티브)에는 들어가지 않는다 — global.css는 NativeWind가 폰에도 넘기므로 넣지 않음.
+      확인: tests/regression/plan-b-fixes.spec.ts, tests/unit/planBFixes.test.ts
+    -->
+    <style id="plan-b-word-break">
+      body,
+      body [dir='auto'] {
+        word-break: keep-all;
+        overflow-wrap: anywhere;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> You need to enable JavaScript to run this app. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  </body>
+</html>

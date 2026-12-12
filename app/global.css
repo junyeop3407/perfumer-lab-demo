@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 5-8(2026-12-12): 웹 스크롤바를 얇게(PC 크롬의 굵은 회색 막대). 폰 앱에는 영향 없음 */
+* {
+  scrollbar-width: thin;
+}
